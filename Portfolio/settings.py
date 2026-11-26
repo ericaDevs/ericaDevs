@@ -46,7 +46,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'django_supabase_storage',  # Supabase Storage Integration
+    'django_supabase_storage',
     'Projects',
     'Contacts',
     'Dashboard',
