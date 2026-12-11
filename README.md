@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://ericadevs.onrender.com">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8C519A,100:BE3045&height=180&section=header&text=NEHEMIAH%20ERIKA%20LOROT&fontSize=34&fontColor=ffffff&fontAlignY=42&desc=Business%20Technology%20Strategist%20%7C%20Full-Stack%20Developer&descSize=14&descAlignY=65&animation=fadeIn" width="100%" alt="Nehemiah Erika Lorot - Business Technology Strategist"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8C519A,100:BE3045&height=180&section=header&text=NEHEMIAH%20ERIKA%20LOROT&fontSize=34&fontColor=ffffff&fontAlignY=42&desc=Business%20Technology%20Strategist%20%7C%20Software%20Engineer&descSize=14&descAlignY=65&animation=fadeIn" width="100%" alt="Nehemiah Erika Lorot - Business Technology Strategist"/>
 </a>
 
 ### Building Technology That Solves Real Business Problems.
